@@ -1,0 +1,19 @@
+# Plant Care Schedule - Development Dependencies
+
+# All runtime dependencies
+-r requirements.txt
+
+# Pre-commit hooks
+pre-commit>=3.3.0
+
+# Additional testing tools
+pytest-mock>=3.11.0
+pytest-html>=3.2.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.0.0
+
+# Build tools
+build>=0.10.0
+twine>=4.0.0

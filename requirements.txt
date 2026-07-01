@@ -1,0 +1,22 @@
+# Plant Care Schedule - Python Dependencies
+
+# Web scraping and HTTP
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# ArXiv API
+arxiv>=2.1.0
+
+# Advanced web crawling (optional but recommended)
+crawl4ai>=0.2.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Type checking
+mypy>=1.5.0
+
+# Code quality
+black>=23.7.0
+pylint>=2.17.0
